@@ -1,0 +1,21 @@
+motor lam_0: ebeveyn=0.019 asamali=0.019 kazanc=%+0.2 retune=0.019 (140s)
+motor lam_0.25: ebeveyn=0.019 asamali=0.019 kazanc=%+0.1 retune=0.019 (306s)
+motor lam_0.75: ebeveyn=0.019 asamali=0.019 kazanc=%+0.1 retune=0.019 (464s)
+motor lam_1: ebeveyn=0.019 asamali=0.019 kazanc=%+0.0 retune=0.019 (551s)
+motor w_asim_dusuk: ebeveyn=0.028 asamali=0.028 kazanc=%+0.0 retune=0.018 (619s)
+motor w_ts_dusuk: ebeveyn=0.011 asamali=0.011 kazanc=%+0.0 retune=0.011 (695s)
+motor w_ts_yuksek: ebeveyn=0.048 asamali=0.048 kazanc=%-0.0 retune=0.047 (804s)
+motor w_ts_yok: ebeveyn=0.009 asamali=0.009 kazanc=%+0.0 retune=0.009 (866s)
+motor w_efor_yuksek: ebeveyn=0.024 asamali=0.024 kazanc=%+0.1 retune=0.024 (908s)
+motor w_yalniz_ise: ebeveyn=0.008 asamali=0.008 kazanc=%+0.0 retune=0.008 (965s)
+motor norm_esit: ebeveyn=1.496 asamali=1.496 kazanc=%+0.0 retune=1.495 (1064s)
+motor norm_ayni_w: ebeveyn=0.212 asamali=0.212 kazanc=%+0.0 retune=0.211 (1105s)
+motor a x0.5 c x0.5: kazanc=%+0.1
+motor a x0.5 c x1.0: kazanc=%-0.2
+motor a x0.5 c x2.0: kazanc=%-0.3
+motor a x1.0 c x0.5: kazanc=%+0.2
+motor a x1.0 c x1.0: kazanc=%-0.2
+motor a x1.0 c x2.0: kazanc=%-0.1
+motor a x2.0 c x0.5: kazanc=%-0.0
+motor a x2.0 c x1.0: kazanc=%-0.1
+motor a x2.0 c x2.0: kazanc=%-0.0

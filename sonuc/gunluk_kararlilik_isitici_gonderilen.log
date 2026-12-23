@@ -1,0 +1,5 @@
+isitici pso_b: rho egitim enb=0.99886 zarf enb=0.99886 kararsiz=0 PM min=22.414879905332697
+isitici pso_c: rho egitim enb=0.99922 zarf enb=0.99922 kararsiz=0 PM min=38.0585523693652
+isitici spsa_b: rho egitim enb=0.99954 zarf enb=0.99954 kararsiz=0 PM min=8.042356287150426
+isitici spsa_c: rho egitim enb=0.99955 zarf enb=0.99955 kararsiz=0 PM min=31.518528988689496
+isitici izleme tablosu [kararsiz/ceza, kararsiz/gecti; kararli/ceza, kararli/gecti] [[0, 3500], [0, 500]] K1-K3: [[3451, 49], [147, 353]] 66.93800568580627

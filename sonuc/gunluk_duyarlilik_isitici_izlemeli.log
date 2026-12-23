@@ -1,0 +1,21 @@
+isitici lam_0: ebeveyn=11.548 asamali=11.157 kazanc=%+3.4 retune=7.648 (53s)
+isitici lam_0.25: ebeveyn=11.634 asamali=11.247 kazanc=%+3.3 retune=7.890 (107s)
+isitici lam_0.75: ebeveyn=11.894 asamali=11.626 kazanc=%+2.3 retune=7.883 (160s)
+isitici lam_1: ebeveyn=12.390 asamali=12.219 kazanc=%+1.4 retune=7.646 (211s)
+isitici w_asim_dusuk: ebeveyn=11.315 asamali=10.684 kazanc=%+5.5 retune=8.277 (263s)
+isitici w_ts_dusuk: ebeveyn=6.116 asamali=5.857 kazanc=%+4.2 retune=4.888 (314s)
+isitici w_ts_yuksek: ebeveyn=33.785 asamali=30.230 kazanc=%+10.5 retune=18.163 (362s)
+isitici w_ts_yok: ebeveyn=4.287 asamali=4.209 kazanc=%+1.8 retune=4.121 (411s)
+isitici w_efor_yuksek: ebeveyn=20.589 asamali=19.797 kazanc=%+3.8 retune=16.197 (459s)
+isitici w_yalniz_ise: ebeveyn=3.227 asamali=3.211 kazanc=%+0.5 retune=3.165 (507s)
+isitici norm_esit: ebeveyn=2.207 asamali=2.121 kazanc=%+3.9 retune=1.825 (555s)
+isitici norm_ayni_w: ebeveyn=1.459 asamali=1.321 kazanc=%+10.8 retune=0.867 (603s)
+isitici a x0.5 c x0.5: kazanc=%+4.0
+isitici a x0.5 c x1.0: kazanc=%+3.3
+isitici a x0.5 c x2.0: kazanc=%+4.1
+isitici a x1.0 c x0.5: kazanc=%+3.9
+isitici a x1.0 c x1.0: kazanc=%+2.6
+isitici a x1.0 c x2.0: kazanc=%+4.1
+isitici a x2.0 c x0.5: kazanc=%+4.2
+isitici a x2.0 c x1.0: kazanc=%+3.5
+isitici a x2.0 c x2.0: kazanc=%+4.3

@@ -1,0 +1,12 @@
+isitici t0: spsa_b=25.457 spsa_c=19.203 pso_b=11.893 pso_c=11.610 pso_b6=11.893 spsa_b2=25.457 ortak=12.183  (16s)
+isitici t1: spsa_b=13.021 spsa_c=11.243 pso_b=11.893 pso_c=11.585 pso_b6=11.893 spsa_b2=13.316 ortak=15.444  (34s)
+isitici t2: spsa_b=25.457 spsa_c=19.153 pso_b=11.674 pso_c=11.776 pso_b6=11.674 spsa_b2=25.457 ortak=9.669  (51s)
+isitici t3: spsa_b=12.582 spsa_c=11.656 pso_b=11.894 pso_c=11.223 pso_b6=11.893 spsa_b2=12.167 ortak=9.145  (69s)
+isitici t4: spsa_b=13.718 spsa_c=11.546 pso_b=11.671 pso_c=11.738 pso_b6=11.670 spsa_b2=13.718 ortak=12.304  (86s)
+isitici t5: spsa_b=11.793 spsa_c=11.936 pso_b=11.893 pso_c=11.173 pso_b6=11.893 spsa_b2=11.579 ortak=9.073  (104s)
+isitici t6: spsa_b=12.850 spsa_c=11.722 pso_b=11.894 pso_c=11.620 pso_b6=11.893 spsa_b2=12.956 ortak=11.384  (122s)
+isitici t7: spsa_b=13.891 spsa_c=13.196 pso_b=12.616 pso_c=11.925 pso_b6=12.611 spsa_b2=12.822 ortak=11.858  (141s)
+isitici t8: spsa_b=11.945 spsa_c=11.595 pso_b=11.894 pso_c=11.218 pso_b6=11.893 spsa_b2=11.945 ortak=13.365  (159s)
+isitici t9: spsa_b=13.566 spsa_c=12.262 pso_b=11.669 pso_c=11.933 pso_b6=11.674 spsa_b2=12.395 ortak=12.416  (177s)
+isitici retune ort=7.656
+isitici gs_egitim zarf ort=9.226 gs_izgara zarf ort=9.495 retune_z64 ort=7.612  toplam 200s

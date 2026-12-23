@@ -1,0 +1,12 @@
+motor t0: spsa_b=0.036 spsa_c=0.035 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.035 ortak=0.409  (28s)
+motor t1: spsa_b=0.024 spsa_c=0.024 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.024 ortak=0.033  (98s)
+motor t2: spsa_b=0.549 spsa_c=0.547 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.549 ortak=0.040  (167s)
+motor t3: spsa_b=0.175 spsa_c=0.174 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.175 ortak=0.033  (239s)
+motor t4: spsa_b=0.152 spsa_c=0.151 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.152 ortak=0.058  (323s)
+motor t5: spsa_b=0.036 spsa_c=0.036 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.035 ortak=0.043  (406s)
+motor t6: spsa_b=0.041 spsa_c=0.033 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.041 ortak=0.032  (488s)
+motor t7: spsa_b=0.026 spsa_c=0.026 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.026 ortak=0.162  (574s)
+motor t8: spsa_b=0.402 spsa_c=0.402 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.402 ortak=0.031  (654s)
+motor t9: spsa_b=0.053 spsa_c=0.053 pso_b=0.019 pso_c=0.019 pso_b6=0.019 spsa_b2=0.029 ortak=0.050  (727s)
+motor retune ort=0.019
+motor gs_egitim zarf ort=0.019 gs_izgara zarf ort=0.019 retune_z64 ort=0.019  toplam 840s

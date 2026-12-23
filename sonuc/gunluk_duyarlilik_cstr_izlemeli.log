@@ -1,0 +1,21 @@
+cstr lam_0: ebeveyn=1.072 asamali=0.785 kazanc=%+26.8 retune=0.693 (96s)
+cstr lam_0.25: ebeveyn=1.086 asamali=0.893 kazanc=%+17.9 retune=0.693 (192s)
+cstr lam_0.75: ebeveyn=1.117 asamali=1.011 kazanc=%+9.6 retune=0.693 (288s)
+cstr lam_1: ebeveyn=1.118 asamali=1.035 kazanc=%+7.4 retune=0.693 (383s)
+cstr w_asim_dusuk: ebeveyn=1.095 asamali=1.012 kazanc=%+7.6 retune=0.693 (478s)
+cstr w_ts_dusuk: ebeveyn=0.528 asamali=0.492 kazanc=%+6.7 retune=0.439 (574s)
+cstr w_ts_yuksek: ebeveyn=3.394 asamali=2.969 kazanc=%+13.0 retune=1.645 (671s)
+cstr w_ts_yok: ebeveyn=0.379 asamali=0.376 kazanc=%+0.6 retune=0.373 (767s)
+cstr w_efor_yuksek: ebeveyn=1.451 asamali=1.289 kazanc=%+11.2 retune=1.059 (1010s)
+cstr w_yalniz_ise: ebeveyn=0.333 asamali=0.333 kazanc=%+0.1 retune=0.332 (1349s)
+cstr norm_esit: ebeveyn=2.130 asamali=2.022 kazanc=%+5.1 retune=1.880 (1458s)
+cstr norm_ayni_w: ebeveyn=0.932 asamali=0.831 kazanc=%+10.9 retune=0.775 (1551s)
+cstr a x0.5 c x0.5: kazanc=%+14.3
+cstr a x0.5 c x1.0: kazanc=%+15.1
+cstr a x0.5 c x2.0: kazanc=%+13.2
+cstr a x1.0 c x0.5: kazanc=%+9.8
+cstr a x1.0 c x1.0: kazanc=%+12.9
+cstr a x1.0 c x2.0: kazanc=%+14.5
+cstr a x2.0 c x0.5: kazanc=%+14.9
+cstr a x2.0 c x1.0: kazanc=%+12.7
+cstr a x2.0 c x2.0: kazanc=%+14.7

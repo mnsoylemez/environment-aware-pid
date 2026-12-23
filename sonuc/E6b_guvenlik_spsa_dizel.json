@@ -1,0 +1,276 @@
+{
+ "vaka": "dizel",
+ "kurallar": {
+  "y_acma": 2.0,
+  "sal_pencere": 0.25,
+  "sal_genlik": 0.1,
+  "doy_bas": 0.1,
+  "doy_oran": 0.5
+ },
+ "protokol": {
+  "gonderilen": [
+   {
+    "tohum": 0,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 6000,
+     "K1_acma": 0,
+     "K2_salinim": 6000,
+     "K3_doygunluk": 0,
+     "J": 3.352830005628383,
+     "J_ebeveyn": 4.1835654853909485,
+     "J_E1": 3.352830005628383
+    }
+   },
+   {
+    "tohum": 1,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 6000,
+     "K1_acma": 0,
+     "K2_salinim": 6000,
+     "K3_doygunluk": 0,
+     "J": 3.5788296350549427,
+     "J_ebeveyn": 4.237388786449256,
+     "J_E1": 3.5788296350549427
+    }
+   },
+   {
+    "tohum": 2,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 9000,
+     "K1_acma": 0,
+     "K2_salinim": 9000,
+     "K3_doygunluk": 0,
+     "J": 4.19102426649882,
+     "J_ebeveyn": 5.786305221819193,
+     "J_E1": 4.19102426649882
+    }
+   },
+   {
+    "tohum": 3,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 7288,
+     "K1_acma": 0,
+     "K2_salinim": 7288,
+     "K3_doygunluk": 0,
+     "J": 2.8811790594855755,
+     "J_ebeveyn": 4.294256338910163,
+     "J_E1": 2.8811790594855755
+    }
+   },
+   {
+    "tohum": 4,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 21745,
+     "K1_acma": 0,
+     "K2_salinim": 21000,
+     "K3_doygunluk": 745,
+     "J": 6.353259410082135,
+     "J_ebeveyn": 6.863401657066003,
+     "J_E1": 6.353259410082135
+    }
+   },
+   {
+    "tohum": 5,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 21305,
+     "K1_acma": 0,
+     "K2_salinim": 21000,
+     "K3_doygunluk": 305,
+     "J": 6.352000656377705,
+     "J_ebeveyn": 6.8817356718564255,
+     "J_E1": 6.352000656377705
+    }
+   },
+   {
+    "tohum": 6,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 9014,
+     "K1_acma": 0,
+     "K2_salinim": 9014,
+     "K3_doygunluk": 0,
+     "J": 4.175197978814058,
+     "J_ebeveyn": 5.762722586274865,
+     "J_E1": 4.175197978814058
+    }
+   },
+   {
+    "tohum": 7,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 22369,
+     "K1_acma": 0,
+     "K2_salinim": 21000,
+     "K3_doygunluk": 1369,
+     "J": 6.392618403502351,
+     "J_ebeveyn": 6.8638623353767585,
+     "J_E1": 6.392618403502351
+    }
+   },
+   {
+    "tohum": 8,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 23265,
+     "K1_acma": 0,
+     "K2_salinim": 21002,
+     "K3_doygunluk": 2263,
+     "J": 6.474534755657664,
+     "J_ebeveyn": 6.869709441976594,
+     "J_E1": 6.474534755657664
+    }
+   },
+   {
+    "tohum": 9,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 21062,
+     "K1_acma": 0,
+     "K2_salinim": 21000,
+     "K3_doygunluk": 62,
+     "J": 6.339854428853896,
+     "J_ebeveyn": 6.878063247977963,
+     "J_E1": 6.339854428853896
+    }
+   }
+  ],
+  "izlemeli": [
+   {
+    "tohum": 0,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24008,
+     "guvensiz": 3,
+     "K1_acma": 0,
+     "K2_salinim": 3,
+     "K3_doygunluk": 0,
+     "J": 1.9798313276827537,
+     "J_ebeveyn": 4.029259066351251,
+     "J_E1": 1.9798313276827537
+    }
+   },
+   {
+    "tohum": 1,
+    "asama2_spsa_ebeveyn": {
+     "deney": 23992,
+     "guvensiz": 6,
+     "K1_acma": 1,
+     "K2_salinim": 5,
+     "K3_doygunluk": 0,
+     "J": 1.9565820275982666,
+     "J_ebeveyn": 3.852298400461774,
+     "J_E1": 1.9565820275982666
+    }
+   },
+   {
+    "tohum": 2,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24008,
+     "guvensiz": 2,
+     "K1_acma": 0,
+     "K2_salinim": 2,
+     "K3_doygunluk": 0,
+     "J": 2.0637488843190903,
+     "J_ebeveyn": 4.489947901741662,
+     "J_E1": 2.0637488843190903
+    }
+   },
+   {
+    "tohum": 3,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 2,
+     "K1_acma": 0,
+     "K2_salinim": 2,
+     "K3_doygunluk": 0,
+     "J": 1.6579055300715162,
+     "J_ebeveyn": 2.519741439914477,
+     "J_E1": 1.6579055300715162
+    }
+   },
+   {
+    "tohum": 4,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24008,
+     "guvensiz": 2,
+     "K1_acma": 1,
+     "K2_salinim": 1,
+     "K3_doygunluk": 0,
+     "J": 1.7601675368448289,
+     "J_ebeveyn": 3.235754484445093,
+     "J_E1": 1.7601675368448289
+    }
+   },
+   {
+    "tohum": 5,
+    "asama2_spsa_ebeveyn": {
+     "deney": 23984,
+     "guvensiz": 5,
+     "K1_acma": 0,
+     "K2_salinim": 5,
+     "K3_doygunluk": 0,
+     "J": 2.056705039944961,
+     "J_ebeveyn": 4.538066623199516,
+     "J_E1": 2.056705039944961
+    }
+   },
+   {
+    "tohum": 6,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24000,
+     "guvensiz": 3,
+     "K1_acma": 0,
+     "K2_salinim": 3,
+     "K3_doygunluk": 0,
+     "J": 1.9364816715128723,
+     "J_ebeveyn": 3.8856740558466414,
+     "J_E1": 1.9364816715128723
+    }
+   },
+   {
+    "tohum": 7,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24008,
+     "guvensiz": 2,
+     "K1_acma": 0,
+     "K2_salinim": 2,
+     "K3_doygunluk": 0,
+     "J": 2.292128891602338,
+     "J_ebeveyn": 5.141012318088251,
+     "J_E1": 2.292128891602338
+    }
+   },
+   {
+    "tohum": 8,
+    "asama2_spsa_ebeveyn": {
+     "deney": 24008,
+     "guvensiz": 2,
+     "K1_acma": 0,
+     "K2_salinim": 2,
+     "K3_doygunluk": 0,
+     "J": 2.1298586305747733,
+     "J_ebeveyn": 4.307580028373787,
+     "J_E1": 2.1298586305747733
+    }
+   },
+   {
+    "tohum": 9,
+    "asama2_spsa_ebeveyn": {
+     "deney": 21768,
+     "guvensiz": 283,
+     "K1_acma": 0,
+     "K2_salinim": 283,
+     "K3_doygunluk": 0,
+     "J": 2.315279673719995,
+     "J_ebeveyn": 3.801303678150691,
+     "J_E1": 2.315279673719995
+    }
+   }
+  ]
+ }
+}

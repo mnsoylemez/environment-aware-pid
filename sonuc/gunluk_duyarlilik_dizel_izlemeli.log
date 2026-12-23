@@ -1,0 +1,21 @@
+dizel lam_0: ebeveyn=1.295 asamali=0.934 kazanc=%+27.8 retune=0.834 (25s)
+dizel lam_0.25: ebeveyn=1.287 asamali=0.976 kazanc=%+24.1 retune=0.833 (51s)
+dizel lam_0.75: ebeveyn=1.436 asamali=1.237 kazanc=%+13.8 retune=0.833 (77s)
+dizel lam_1: ebeveyn=1.628 asamali=1.422 kazanc=%+12.7 retune=0.858 (102s)
+dizel w_asim_dusuk: ebeveyn=1.286 asamali=1.165 kazanc=%+9.4 retune=0.831 (128s)
+dizel w_ts_dusuk: ebeveyn=0.708 asamali=0.639 kazanc=%+9.7 retune=0.537 (154s)
+dizel w_ts_yuksek: ebeveyn=3.445 asamali=3.095 kazanc=%+10.4 retune=1.948 (180s)
+dizel w_ts_yok: ebeveyn=0.493 asamali=0.469 kazanc=%+4.7 retune=0.460 (206s)
+dizel w_efor_yuksek: ebeveyn=2.765 asamali=2.536 kazanc=%+8.3 retune=2.100 (232s)
+dizel w_yalniz_ise: ebeveyn=0.327 asamali=0.325 kazanc=%+0.8 retune=0.320 (258s)
+dizel norm_esit: ebeveyn=1.564 asamali=1.464 kazanc=%+6.4 retune=1.304 (284s)
+dizel norm_ayni_w: ebeveyn=0.698 asamali=0.583 kazanc=%+16.5 retune=0.536 (311s)
+dizel a x0.5 c x0.5: kazanc=%+20.5
+dizel a x0.5 c x1.0: kazanc=%+18.1
+dizel a x0.5 c x2.0: kazanc=%+17.0
+dizel a x1.0 c x0.5: kazanc=%+17.9
+dizel a x1.0 c x1.0: kazanc=%+18.0
+dizel a x1.0 c x2.0: kazanc=%+15.7
+dizel a x2.0 c x0.5: kazanc=%+5.9
+dizel a x2.0 c x1.0: kazanc=%+10.3
+dizel a x2.0 c x2.0: kazanc=%+13.0

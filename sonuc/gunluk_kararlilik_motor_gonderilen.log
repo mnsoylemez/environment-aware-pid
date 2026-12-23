@@ -1,0 +1,5 @@
+motor pso_b: rho egitim enb=1.00000 zarf enb=1.00000 kararsiz=0 PM min=67.82055685912682
+motor pso_c: rho egitim enb=1.00000 zarf enb=1.00000 kararsiz=0 PM min=67.84311013472288
+motor spsa_b: rho egitim enb=1.88629 zarf enb=1.88698 kararsiz=1024 PM min=69.85251419791159
+motor spsa_c: rho egitim enb=2.03755 zarf enb=2.17671 kararsiz=1024 PM min=69.25433912638434
+motor izleme tablosu [kararsiz/ceza, kararsiz/gecti; kararli/ceza, kararli/gecti] [[1, 3213], [0, 786]] K1-K3: [[3208, 6], [16, 770]] 3.679760456085205

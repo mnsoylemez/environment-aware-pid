@@ -1,0 +1,5 @@
+dizel pso_b: rho egitim enb=0.99052 zarf enb=0.99035 kararsiz=0 PM min=49.04725018262104
+dizel pso_c: rho egitim enb=0.99546 zarf enb=0.99808 kararsiz=0 PM min=52.05060232798756
+dizel spsa_b: rho egitim enb=1.00109 zarf enb=0.99921 kararsiz=0 PM min=-1095.4722137720698
+dizel spsa_c: rho egitim enb=0.99641 zarf enb=1.00290 kararsiz=6 PM min=55.4406842806811
+dizel izleme tablosu [kararsiz/ceza, kararsiz/gecti; kararli/ceza, kararli/gecti] [[0, 3672], [0, 328]] K1-K3: [[3559, 113], [8, 320]] 7.747025489807129
